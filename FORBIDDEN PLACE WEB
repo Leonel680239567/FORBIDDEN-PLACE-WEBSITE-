@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FORBIDDEN PLACE</title>
+<style>
+/* Reset & Body */
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Poppins', sans-serif; }
+body {
+  background: linear-gradient(135deg, #121212, #1e1e2d);
+  color: #e9ecef;
+  padding: 20px;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  background: #1e1e2d;
+  border-radius: 15px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.5);
+  padding: 30px;
+}
+
+/* Title */
+.title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 20px;
+  background: linear-gradient(45deg, #ff0000, #ff9900);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: 1rem;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #6c757d;
+}
+
+/* Grid for tools/buttons */
+.tool-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.tool-box {
+  background: #2d2d3d;
+  border: 1px solid #444;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.tool-box:hover {
+  border-color: #ff0000;
+  box-shadow: 0 8px 20px rgba(255,0,0,0.3);
+  transform: translateY(-5px);
+}
+
+.tool-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-top: 10px;
+  color: #e9ecef;
+}
+
+/* Footer */
+footer {
+  margin-top: 40px;
+  font-size: 0.85rem;
+  color: #888;
+  text-align: center;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="title">FORBIDDEN PLACE</div>
+  <div class="subtitle">All your tools are encrypted and safe</div>
+
+  <div class="tool-grid">
+    <!-- Example Tool Boxes -->
+    <a href="https://www.mediafire.com/file/qrkr30pqe3bwd4/GB_WHATSAPP_V31.apk" target="_blank">
+      <div class="tool-box">
+        <img src="https://share.google/ya6eIdvpN4gc5wCST" class="tool-icon" width="70" height="70" alt="GB WHATSAPP">
+        <div class="tool-name">GB WHATSAPP</div>
+      </div>
+    </a>
+
+    <a href="https://ftgmt.tools.pages.dev/t-mail" target="_blank">
+      <div class="tool-box">
+        <img src="https://i.postimg.cc/3JBtfs62/FTGM-ILT-Tool.png" class="tool-icon" width="70" height="70" alt="Temp Mail">
+        <div class="tool-name">Temp Mail</div>
+      </div>
+    </a>
+
+    <a href="https://ftgmttools.pages.dev/htm-encryptor" target="_blank">
+      <div class="tool-box">
+        <img src="https://i.postimg.cc/PqKVLBbt/FTGM-HTML-Locker.png" class="tool-icon" width="70" height="70" alt="HTML Encryptor">
+        <div class="tool-name">HTML Encryptor</div>
+      </div>
+    </a>
+
+    <!-- Add all other tool boxes here exactly as in your original files -->
+  </div>
+</div>
+
+<footer>
+  All rights reserved
+</footer>
+
+<script>
+// Keep your full encrypted string intact
+let encrypted = "CjwhRE9DVFlQRSBodG1sPgo8aHRtbCBsYW5nPSJlbiI+CjxoZWFkPgogIDxtZXRhIGNoYXJzZXQ9IlVURi04Ij4KICA8bWV0YSBuYW1lPSJ2aWV3cG9ydCIgY29udGVudD0id2lkdGg9ZGV2aWNlLXdpZHRoLGluaXRpYWwtc2NhbGU9MS4wIj4KICA8dGl0bGU+Rk9SQklEREVOIFBMQUNFIEFSRU5B4p2kPC90aXRsZT4KICA8bGluayBocmVmPSJodHRwczovL2ZvbnRzLmdvb2dsZWFwaXMuY29tL2NzczI/ZmFtaWx5PVBvcHBpbnM6d2dodEAzMDA7NDAwOzYwMDs3MDAmZGlzcGxheT1zd2FwIiByZWw9InN0eWxlc2hlZXQiPgogIDxzdHlsZT4KICAgIGJvZHkgewogICAgICBtYXJnaW46IDA7CiAgICAgIHBhZGRpbmc6IDA7CiAgICAgIGZvbnQtZmFtaWx5OiAnUG9wcGlucycsIHNhbnMtc2VyaWY7CiAgICAgIHRleHQtYWxpZ246IGNlbnRlcjsKICAgICAgcGFkZGluZy10b3A6IDIwcHg7CiAgICAgIHBhZGRpbmctYm90dG9tOiAyMHB4OwogICAgICB0cmFuc2l0aW9uOiBiYWNrZ3JvdW5kLWNvbG9yIDAuNXMsIGNvbG9yIDAuNXM7CiAgICAgIAogICAgICAgIGJvZHkgewogICAgICAgICAgYmFja2dyb3VuZC1jb2xvcjogIzEyMTIxMjsKICAgICAgICAgIGNvbG9yOiAjZTllY2VmOwogICAgICAgIH0KICAgICAgICAuY29udGFpbmVyIHsKICAgICAgICAgIGJhY2tncm91bmQ6ICMxZTFlMWU7CiAgICAgICAgICBib3gtc2hhZG93OiAwIDEwcHggMzBweCByZ2JhKDAsMCwwLDAuNSk7CiAgICAgICAgfQogICAgICAgIC50b29sLWJveCB7CiAgICAgICAgICBiYWNrZ3JvdW5kOiAjMmQyZDJkOwogICAgICAgICAgYm9yZGVyOiAxcHggc29saWQgIzQ0NDsKICAgICAgICAgIGJveC1zaGFkb3c6IDAgNHB4IDEwcHggcmdiYSgwLDAsMCwwLjIpOwogICAgICAgICAgYm9yZGVyLWxlZnQ6IDRweCBzb2xpZCAjZmYwMDAwOwogICAgICAgIH0KICAgICAgICAudG9vbC1ib3g6aG92ZXIgewogICAgICAgICAgYm9yZGVyLWNvbG9yOiAjZmYwMDAwOwogICAgICAgICAgYm94LXNoYWRvdzogMCA4cHggMjBweCByZ2JhKDAsMCwwLDAuNCk7CiAgICAgICAgfQogICAgICAgIC50b29sLW5hbWUgewogICAgICAgICAgY29sb3I6ICNlOWVjZWY7CiAgICAgICAgfQogICAgICAgIC5mb290ZXItYnV0dG9uIHsKICAgICAgICAgIGJveC1zaGFkb3c6IDAgM3B4IDhweCByZ2JhKDAsMCwwLDAuNSk7CiAgICAgICAgfQogICAgICAgIC53YXRlcm1hcmsgewogICAgICAgICAgY29sb3I6ICNhYWE7CiAgICAgICAgfQogICAgICAKICAgIH0KICAgIAogICAgLmNvbnRhaW5lciB7CiAgICAgIG1heC13aWR0aDogMTAwMHB4OwogICAgICBtYXJnaW46IGF1dG87CiAgICAgIHBhZGRpbmc6IDIwcHg7CiAgICAgIGJvcmRlci1yYWRpdXM6IDIwcHg7CiAgICAgIGJveC1zaGFkb3c6IDAgMTBweCAzMHB4IHJnYmEoMCwwLDAsMC4wOCk7CiAgICAgIHRyYW5zaXRpb246IGJhY2tncm91bmQgMC41cywgYm94LXNoYWRvdyAwLjVzOwogICAgfQogICAgCiAgICAudGl0bGUgewogICAgICBmb250LXNpemU6IDIuOHJlbTsKICAgICAgZm9udC13ZWlnaHQ6IDcwMDsKICAgICAgYmFja2dyb3VuZDogbGluZWFyLWdyYWRpZW50KDQ1ZGVnLCAjZmYwMDAwLCAjNmY0MmMxKTsKICAgICAgLXdlYmtpdC1iYWNrZ3JvdW5kLWNsaXA6IHRleHQ7CiAgICAgIGNvbG9yOiB0cmFuc3BhcmVudDsKICAgICAgbWFyZ2luLWJvdHRvbTogNXB4OwogICAgfQogICAg
+// (keep your full string as-is)
+
+function decryptAndExecute() {
+    try {
+        let original = decodeURIComponent(escape(atob(encrypted)));
+        document.open();
+        document.write(original);
+        document.close();
+    } catch (e) {
+        document.write('<h1 style="color:red; text-align:center; margin-top:50px;">DECRYPTION ERROR!</h1><p style="text-align:center;">'+e.message+'</p>');
+    }
+}
+
+// Execute immediately
+decryptAndExecute();
+</script>
+
+</body>
+</html>
